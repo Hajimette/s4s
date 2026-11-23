@@ -1,71 +1,101 @@
-.thumb 
+@Tonjok: At 1 range, if a wind tome is in the inventory, adds the unit's Magic to Attack
+@(physical weapons only; magic weapons already use Magic).
+@Wind tome item IDs: 0xBD, 0xBE, 0xBF, 0x3E
 
-.global Tonjok 
-.type Tonjok, %function 
-Tonjok: 
-push {r4-r7, r14}
-mov r4, r0 @atkr
+.equ TonjokID, SkillTester+4
 
-.set gBattleStats, 0x203A4D4
+.thumb
 
-mov r0, r4 @attacker data // Checks if lass has Tonjok at 1 range 
-ldr r1, =TonjokID  
-lsl r1, #24  
-lsr r1, #24  
-bl SkillTester  
-cmp r0, #0 
-beq End //It checks twice???
+push {r4-r7,lr}
 
-@check range
-ldr r0,=#0x203A4D4 @battle stats
-ldrb r0,[r0,#2] @range
-cmp r0,#1
-bgt End
+@goes in the battle loop AFTER the stat routines (BC_Power etc.), because it changes
+@Attack (+0x5A) and BC_Power would overwrite it if Tonjok ran before it.
+@r0 is the unit being calculated
+@r1 is its opponent
 
-/*
-@Tonjok_WindTomeList
-mov r3 ,#0x1E @r3 will be both a counter so we loop exactly 5 times and a load offset
+mov r4, r0
 
-OuterLoopStart:
-ldrb r0,[r4,r3] @Load the current inventory slot's item ID into r0 (loads from address [value in r4] + [value in r3])
-ldr r1,=TonjokWindTomeList @Load pointer to start of WindTomesList into r1
+@only touch the real battle structs (gBattleActor 0x0203A4EC, gBattleTarget 0x0203A56C)
+ldr r1, =0x0203A4EC
+cmp r4, r1
+beq IsBattleUnit
+add r1, #0x80
+cmp r4, r1
+bne Done
+IsBattleUnit:
 
-InnerLoopStart:
-ldrb r2,[r1] @Load current entry in wind tome list into r2
+@has Tonjok?
+ldr r3, SkillTester
+mov lr, r3
+mov r0, r4
+ldr r1, TonjokID
+.short 0xf800
+cmp r0, #0
+beq Done
 
-cmp r2,#0 @Check if it's the list terminator
-beq InnerLoopExit @Exit the inner loop if so
+@range 1 only
+ldr r0, =0x0203A4D4 @battle stats
+ldrb r0, [r0, #2] @range
+cmp r0, #1
+bgt Done
 
-cmp r2,r0 @Check if the current item is the current wind tome
-beq OuterLoopExit @If so, we end both loops since we've found at least 1 wind tome
+@physical weapons only (same test SpurMag uses, inverted)
+mov r1, #0x4c @weapon ability word
+ldr r1, [r4, r1]
+mov r2, #0x42
+tst r1, r2
+bne Done
 
-add r1, #1 @Increment the pointer to WindTomesList to get the next list item
-b InnerLoopStart @Restart the inner loop
+@look for a wind tome in the 5 inventory slots (item ID is the low byte)
+mov r5, #0x1E
+ItemLoop:
+ldrb r0, [r4, r5]
+cmp r0, #0xBD
+beq Found
+cmp r0, #0xBE
+beq Found
+cmp r0, #0xBF
+beq Found
+cmp r0, #0x3E
+beq Found
+add r5, #2
+cmp r5, #0x26
+ble ItemLoop
+b Done
 
-InnerLoopExit:
-add r3, #2 @Increment the load offset to the next inventory item 
-cmp r3, #0x26 @Check if the offset is greater than 0x26
-bgt End @If so, we're out of the inventory and didn't find anything, so exit the function
-b OuterLoopStart
+Found:
+@real Unit* from the deployment byte (same as Synergy does)
+ldrb r0, [r4, #0x0B]
+ldr r3, GetUnitPtr
+mov lr, r3
+.short 0xf800
+cmp r0, #0
+beq Done
 
-OuterLoopExit:
-*/
-@ When this point is reached, you can be sure there is at least 1 wind tome in the inventory
+@Magic, from the Str/Mag split's getter
+ldr r3, MagGetterPtr
+mov lr, r3
+.short 0xf800
 
-@get mag stat
-mov r0,r4
-add r0,#0x3A
-ldrb r0,[r0] @r0 = mag; Loads magic into R0
+@Attack += Magic
+mov r1, #0x5A
+ldrh r2, [r4, r1]
+add r2, r0
+strh r2, [r4, r1]
 
-mov     r1,r4        @Move attacker data into r1.
-add     r1,#0x5A    @Move to the attacker's power.
-ldrh    r3,[r1]        @Load the attacker's power into r3.
-add     r3,r0    @Add r0 to the attacker's power.
-strh     r3,[r1]        @Store attacker power.
-
-End:
+Done:
 pop {r4-r7}
 pop {r0}
 bx r0
-.align
+
+.align 2
 .ltorg
+
+GetUnitPtr:
+.word 0x08019430 @GetUnit (from FE8_clean.sym)
+MagGetterPtr:
+.word 0x080191B8 @MagGetter from the Str/Mag split
+
+SkillTester:
+@ POIN SkillTester
+@ WORD TonjokID

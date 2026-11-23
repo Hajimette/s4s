@@ -35,6 +35,7 @@ CharacterEvent(Flag17,Int2AmeKoyori, 0x1, 0x35)
 CharacterEvent(Flag18,Int2AmeChloe, 0x1, 0x1A)
 CharacterEvent(Flag19,Int2AmeLui, 0x1, 0x2E)
 CharacterEvent(FlagA,Int2AmeWatame, 0x1, 0xB)
+CharacterEvent(FlagB,Int2AmeNene, 0x1, 0xC)
 	END_MAIN
 
 MiscBasedEvents:
@@ -165,6 +166,10 @@ ChloeInt2:
 UNIT 0x1A 0x1 Amelia Level(1,Ally,False) [26,18] 0x0 0x0 0x0 0x0 [0,0] NoAI
 UNIT
 
+NeneInt2:
+UNIT 0xC 0x1 Amelia Level(1,Ally,False) [8,13] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT
+
 LuiLapInt2:
 UNIT 0x2E 0x1 Amelia Level(1,Ally,False) [6,2] 0x0 0x0 0x0 0x0 [0,0] NoAI
 UNIT 0x2F 0x1 Amelia Level(1,Ally,False) [5,2] 0x0 0x0 0x0 0x0 [0,0] NoAI
@@ -244,6 +249,12 @@ BEQ 8 sC s7
 LOAD1 0 ChloeInt2
 LABEL 8
 
+
+CHECK_ALIVE 0xC
+SVAL s7 0
+BEQ 25 sC s7
+LOAD1 0 NeneInt2
+LABEL 25
 
 CHECK_ALIVE 0x2E
 SVAL s7 0
@@ -354,6 +365,18 @@ MusicChange(0x64)
 NoFade
 ENDA
 
+Int2AmeNene:
+TalkConvo(Int2Nene)
+AddUnitStatus(0xC, Magic , 3)
+AddUnitStatus(0xC, Strength , 3)
+SubUnitStatus(0xC, Defense, 3)
+SubUnitStatus(0xC, Resistance, 3)
+	TextBox(NeneInterlude2Status)
+NoFade
+ENDA
+
+
+
 Chp9xInn:
 FadeBlack
 CAM1 [7,9]
@@ -456,6 +479,11 @@ BEQ 8 sC s7
 LOAD1 0 ChloeInt2
 LABEL 8
 
+CHECK_ALIVE 0xC
+SVAL s7 0
+BEQ 25 sC s7
+LOAD1 0 NeneInt2
+LABEL 25
 
 CHECK_ALIVE 0x2E
 SVAL s7 0
@@ -484,19 +512,26 @@ STAL 15
 CallMenu(Interlude2Menu)
 SVAL s7 0
 BEQ 0 sC s7
-
+MusicChange(0x28)
+Text(Int2PelagiaChoice)
+STAL 30
+Text(LaplusInt2End)
 
 
 
 MNC2 12
 GOTO 21
 LABEL 0 //CANDY KINGDOM ARC
-
-
+MusicChange(0x28)
+Text(Int2KingdomChoice)
+STAL 30
+Text(LaplusInt2KingdomEnd)
 
 
 	MNC2 16
 LABEL 21
+
+
 	NoFade
 	ENDA
 

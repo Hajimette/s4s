@@ -1,0 +1,30 @@
+// Mug Exceed compatibility for the text engine (used when half-body portraits are off).
+//
+// The text engine replaces the vanilla Face_OnIdle at $55BC, so the Mug Exceed
+// hook at $55D2 inside the old function never runs. This drives the same drawing
+// code (mug_exceed1.dmp) from the text engine's Face_OnIdle hook instead:
+//  - Face_OnIdle_MugExceed: the vanilla hidden-portrait check (display bit 0x4000),
+//    then a tail call into the Mug Exceed routine.
+//  - MugExceed_FaceDraw: mug_exceed1, which draws the portrait and, for portraits
+//    whose data byte +0x1A is 1, the two extra 32x16 pieces. Its sprite draw calls
+//    go through TextEngine_PutFaceSprite, so the screen effects still move the pieces.
+// The Mug Exceed hooks at $5B78 and $5D1C are not touched by the text engine.
+
+ALIGN 4
+MugExceed_FaceDraw:
+#incbin "MugExceed/mug_exceed1.dmp"
+WORD $080057A5                          // GetFaceDisplayBits
+POIN (TextEngine_PutFaceSprite|1)        // was $08005429 (vanilla sprite draw)
+WORD $1010
+WORD $08590F4C                          // gObject_32x16
+BYTE $18 $47 $20 $47 $30 $47 $38 $47 $40 $47 // bx r3, r4, r6, r7, r8
+ALIGN 4
+
+Face_OnIdle_MugExceed:
+SHORT $6B01        // ldr r1, [r0, #0x30]   ; displayBits
+SHORT $0449        // lsl r1, r1, #17       ; bit 14 (hidden) into the sign bit
+SHORT $D401        // bmi done
+SHORT $4B01        // ldr r3, [pc, #4]
+SHORT $4718        // bx r3                 ; tail call, returns to the caller
+SHORT $4770        // done: bx lr
+POIN (MugExceed_FaceDraw|1)

@@ -91,11 +91,13 @@ ALIGN 4
 Gamble:
 #incbin "Gamble/Gamble.dmp"
 
+/*
 ALIGN 4
 Hawkeye:
 #incbin "Hawkeye/Hawkeye.dmp"
 POIN SkillTester
 WORD HawkeyeID
+*/
 
 ALIGN 4
 HeavyStrikes:

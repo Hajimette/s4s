@@ -441,3 +441,17 @@ SkillDescription(GozaruID, SD_Gozaru)
 SkillDescription(AlchemistID, SD_Alchemist)
 SkillDescription(HarmlessID,SD_Harmless)
 SkillDescription(SynergyID,SD_Synergy)
+SkillDescription(WhiteLionID,SD_WLion)
+SkillDescription(GigamaxID,SD_Gigamax)
+SkillDescription(HydrophobicID,SD_Hydrophobic)
+SkillDescription(NNNID,SD_NNN)
+SkillDescription(DemonStanceID,SD_DemonStance)
+SkillDescription(ToleranceID,SD_Tolerance)
+SkillDescription(AdrenalineID,SD_Adrenaline)
+SkillDescription(CatReflexID,SD_CatReflex)
+
+
+
+
+
+

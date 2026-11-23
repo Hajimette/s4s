@@ -31,11 +31,11 @@ POP
 
 ALIGN 4
 NewFireEmblemLogoGraphic:
-#incbin "HoloEmblemLogo.dmp"
+#incbin "NoTitle.dmp"
 
 ALIGN 4
 TitleName:
-#incbin "Scroll.dmp"
+#incbin "NewCreds.dmp"
 
 ALIGN 4
 ForegroundImage:

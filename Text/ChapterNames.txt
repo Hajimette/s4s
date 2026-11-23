@@ -35,30 +35,30 @@ Chapter 8: Broken Pact[X]
 Chapter 8x: The Oni[X]
 
 ## Chp10Title
-Chapter 10B: Trail of Tears[X]
+Chapter 9B: Trail of Tears[X]
 
 ## Chp11Title
-Chapter 11B: Till Death[X]
+Chapter 10B: Till Death[X]
 
 ## Chp12Title
-Chapter 12B: Fanaticism[X]
+Chapter 11B: Fanaticism[X]
 
 ## Chp13Title
-Chapter 13B: Bloody Palms[X]
+Chapter 12B: Bloody Palms[X]
 
 
 
 ## Chp10ATitle
-Chapter 10A: Unorganized Retreat[X]
+Chapter 9A: Unorganized Retreat[X]
 
 ## Chp11ATitle
-Chapter 11A: Invasion[X]
+Chapter 10A: Invasion[X]
 
 ## Chp12ATitle
-Chapter 12A: Princess of Sweets[X]
+Chapter 111A: Princess of Sweets[X]
 
 ## Chp13ATitle
-Chapter 13A: Cornered Beasts[X]
+Chapter 12A: Cornered Beasts[X]
 
 
 

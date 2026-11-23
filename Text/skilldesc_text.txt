@@ -319,8 +319,9 @@ Rally Movement: +1 Move[N]
 to allies within 2 tiles.[X]
 
 ## SD_RallySpectrum
-Rally Society: +10 all stats[N]
-and +3 Mov to allies in 2 tiles.[X]
+Rally Society: +12 all stats and[N]
++2 Mov to allies in 3 tiles.[N]
+Max 3 uses per chapter.[X]
 
 ## SD_BowRangeUp
 Bow Range +1: Maximum range[N]
@@ -629,8 +630,9 @@ Vantage+: User always attacks first,[N]
 even if attacked. Negates crits.[X]
 
 ## SD_Hawkeye
-Hawkeye: User will[N]
-always hit the enemy.[X]
+Hawkeye: Lui identifies weak points[N]
+against enemies she fights and debuffs[N]
+their stats by 10. Ends after 5 turns.[X]
 
 ## SD_Solidarity
 Solidarity: Critical and Critical[N]
@@ -922,8 +924,8 @@ Insight: Hit +20.[X]
 Vigilance: Avoid +20.[X]
 
 ## SD_Daunt
-Daunt: -5 Hit and Crit to all[N]
-enemy units in a 3-tile radius.[X]
+Inochi: Enemies in 3 tiles[N]
+suffer Crit and Crit AVO -50.[X]
 
 ## SD_BloodTide
 Blood Tide: Atk and Hit +5[N]
@@ -1842,17 +1844,18 @@ Investigation: Adjacent units receive[N]
 Amelia's (Str+Mt/2) during combat.[X]
 
 ## SD_Tonjok
-Tonjok: Converts magic to physical[N]
-damage at 1 range when there's a[N]
-wind tome in her inventory.[X]
+Tonjok: Reine converts her magic[N]
+stat into physical damage at 1[N]
+range when holding a wind tome.[X]
 
 ## SD_Gozaru
 Way of the Gozaru: If 3 enemies are[N]
 in two spaces, add (Spd/2) to damage.[X]
 
 ## SD_Alchemist
-Alchemist: Has a chance upon defeating[N]
-an enemy to create an item.[X]
+Alchemist: After defeating an enemy,[N]
+Koyori uses their skin to have a[N]
+(Skl+Lck/2)% chance to create an item.[X]
 
 ## SD_Harmless
 Harmless: Watame gains +200[N]
@@ -1861,3 +1864,41 @@ AVO when attacked by enemies.[X]
 ## SD_Synergy
 Synergy: Laplus adds magic stat[N]
 to physical attacks in 2 spaces.[X]
+
+## SD_WLion
+White Lion: Botan always negates[N]
+20% of all enemy Def and Res.[X]
+
+## SD_Gigamax
+Super Hyper Ginga Victory Nenechi: If[N]
+enemy is 5+ levels higher, Nene gets[N]
++10 Str, Mag and Spd during combat.[X]
+
+## SD_Hydrophobic
+Hydrophobic: Chloe gains +2 Mov[N]
+and +12 Speed when raining or[N]
+near water in 4 tiles.[X]
+
+## SD_NNN
+NNN: Risu gains +3 SKL/SPD for[N]
+the chapter after defeating an[N]
+enemy. Max 30, decreases by turn.[X]
+
+## SD_DemonStance
+Demon Stance: If Ayame has both[N]
+Asura and Rakshasa, grants Luck[N]
+to attack. If holding 1, (Lck/2).[X]
+
+## SD_Tolerance
+Alcohol Tolerance: If Lamy[N]
+gets attacked, adds her magic[N]
+stat to resistance.[X]
+
+## SD_Adrenaline
+Adrenaline: +2 Atk and Speed[N]
+for every HP lost/2.[X]
+
+## SD_CatReflex
+Cat Reflex: Zeta always[N]
+dodges the first enemy[N]
+strike during combat.[X]

@@ -17,11 +17,39 @@
 //Laplus
 #define SynergyID 130
 
-//Investigation
-#define InvestigationID 201
+//DemonStance
+#define DemonStanceID 201
 
-//Harmless +100 AVO when attacked
+//Investigation: Adjacent allies gain Amelia's (Str+Mt/2)
+//By Contro
+#define InvestigationID 209
+
+//Harmless +200 AVO when attacked
 #define HarmlessID 140
+
+//White Lion: Always negates 20% of enemy def/res during combat.
+#define WhiteLionID 144
+
+//Gigamax Nenechi: Nene receives +10 Atk, Str and Mag when enemy's level is higher by 5 or more
+#define GigamaxID 97
+
+//Hydrophobic: Chloe gains +2 Mov and +12 speed when raining or near water in 4 tiles.
+#define HydrophobicID 42
+
+//NNN: Risu gains +3
+#define NNNID 208
+
+// Alcohol Tolerance: When attacked, Lamy adds her magic stat to resistance.
+#define ToleranceID 142
+
+#define HawkeyeID 221
+
+
+#define AdrenalineID 129
+
+#define CatReflexID 98
+
+
 
 //AI Skills
 
@@ -116,7 +144,7 @@
 
 //Solidarity: Critical and Critical Avoid +10 to adjacent allies.
 //By SD9k
-#define SolidarityID 208
+#define SolidarityID 255
 
 //Spur Skills: Adjacent allies gain +4 to their respective stat.
 //Author Unknown (Initial Commit)
@@ -135,9 +163,7 @@
 #define UpWithArchID 255
 
 
-//Investigation: Adjacent allies gain Amelia's (Str+Mt/2)
-//By Contro
-#define InvestigationID 209
+
 
 //Voice of Peace: Enemies within 2 tiles deal -2 damage.
 //Author Unknown (Initial Commit)
@@ -490,7 +516,7 @@
 
 //Super Luck: Use luck as crit rate
 //By Jester
-#define SuperLuckID 129
+#define SuperLuckID 255
 
 //Technician: Increase weapon damage by 50% if using an E-ranked weapon.
 //By Jester
@@ -654,7 +680,7 @@
 
 //Hawkeye: User will always hit the enemy.
 //By SD9k
-#define HawkeyeID 221
+//#define HawkeyeID 221
 
 //Heavy Strikes: Add weapon weight to critical chance.
 //By Datagne
@@ -809,7 +835,7 @@
 
 //Heavy Blade: +4 Damage/-2 Attack Speed when unit’s Con. is bigger than the enemy.
 //By Mikey Seregon
-#define HeavyBladeID 98
+#define HeavyBladeID 255
 
 //Dancing Blade: +4 Attack Speed/-2 Damage when unit’s Con. is lower than the enemy.
 //By Mikey Seregon
@@ -933,7 +959,7 @@
 
 //Deadeye: Doubles hit rate. Skill% chance to inflict sleep.
 //By Sme
-#define DeadeyeID 42
+#define DeadeyeID 255
 
 //Devil's Luck: Immune to Devil Reversal. Gives unit's Devil Reversal to the enemy. (31-Luck % chance of Devil Reversal).
 //By Leonarth
@@ -1090,7 +1116,7 @@
 
 //Moonlight: Cannot double but opponent cannot counterattack.
 //By Sme
-#define MoonlightID 142
+#define MoonlightID 255
 
 // Reckless Fighter: Both units in combat always double. 
 // By Vesly 
@@ -1416,7 +1442,7 @@
 
 //Poise: +1 Move. Negates enemy hit bonus from weapon triangle advantage.
 //By Zeta
-#define PoiseID 144
+#define PoiseID 255
 
 //Amische: This unit's religion disallows them from using non-Iron weaponry.
 //By Sme
@@ -1447,7 +1473,7 @@
 
 //Pathfinder: Allies within 3 spaces can Canto.
 // By Devisio
-#define PathfinderID 97
+#define PathfinderID 255
 
 //Arms Master: Unit can S rank more than one weapon.
 // By Snerdels

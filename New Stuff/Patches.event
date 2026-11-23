@@ -1,3 +1,5 @@
+
+
 #include "CustomItems/_Staff6C_BasicCases.event"
 #include "MapEmotions/MapEmotion.event"
 //#include "ChapterTransitions/ChapterTransitionInstaller.event"
@@ -25,7 +27,9 @@
     #include "DragzEventMenu/LordSplitMenuPlus.event"
     #include "FixedGrowths/FixedGrowthsModeInstaller.event"
     #include "_1RN/Installer.event"
-    #include "TextRework/_FE8-Text_Engine_Rework_EA.event"
+
+
+
     #include "SetUnitStatusVesly/SetStatusInstaller.event"
 #include "UseItemEffect/Installer.event"
     #include "ItemSpecialEffect/Installer.event"
@@ -72,7 +76,7 @@ ALIGN 4
 //	#include "SilentGiveItem/SilentGiveItem.lyn.event"
 
 // #include "ChangePortrait/Installer.event"
-
+     #include "TextRework/_FE8-Text_Engine_Rework_EA.event"
 
 
 

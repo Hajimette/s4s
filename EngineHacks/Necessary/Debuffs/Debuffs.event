@@ -50,14 +50,14 @@ EternalVanity_Link:
 WORD EternalVanityID 
 
 
-SpecStrAmount_Link: WORD 10
-SpecMagAmount_Link: WORD 10
-SpecSklAmount_Link: WORD 10
-SpecSpdAmount_Link: WORD 10
-SpecDefAmount_Link: WORD 10
-SpecResAmount_Link: WORD 10
-SpecLukAmount_Link: WORD 10
-SpecMovAmount_Link: WORD 3
+SpecStrAmount_Link: WORD 12
+SpecMagAmount_Link: WORD 12
+SpecSklAmount_Link: WORD 12
+SpecSpdAmount_Link: WORD 12
+SpecDefAmount_Link: WORD 12
+SpecResAmount_Link: WORD 12
+SpecLukAmount_Link: WORD 12
+SpecMovAmount_Link: WORD 2
 
 
 SpecRallyAmount_Link: 

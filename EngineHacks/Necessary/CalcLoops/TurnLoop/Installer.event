@@ -150,6 +150,7 @@ StartOfTurnBuffFunctionEntry(RallyChaosID	, IsRallyApplicable,	RallyChaosFunc)
 
 StartOfTurnBuffFunctionEntry(OddFootedID, IsOddFootedApplicable, OddFooted)
 StartOfTurnBuffFunctionEntry(EvenFootedID, IsEvenFootedApplicable, EvenFooted)
+StartOfTurnBuffFunctionEntry(HydrophobicID, IsHydrophobicApplicable, HydrophobicMov)
 
 #include "StartOfTurn_CalcLoop.lyn.event" 
 

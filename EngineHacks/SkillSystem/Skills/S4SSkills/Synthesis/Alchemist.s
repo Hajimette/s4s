@@ -1,79 +1,88 @@
-.macro blh to, reg=r3
-  ldr \reg, =\to
-  mov lr, \reg
-  .short 0xf800
-.endm
+ .thumb
 .equ AlchemistID, SkillTester+4
 .equ AlchemistEvent, AlchemistID+4
-.thumb
-push	{lr}
+ 
 
+ 
+push {r4-r7, lr}
+ 
 @check if dead
-ldrb	r0, [r4,#0x13]
-cmp	r0, #0x00
-beq	End
-
+ldrb r0, [r4, #0x13]
+cmp r0, #0x00
+beq End
+ 
 @check if attacked this turn
-ldrb 	r0, [r6,#0x11]	@action taken this turn
-cmp	r0, #0x2 @attack
-bne	End
-ldrb 	r0, [r6,#0x0C]	@allegiance byte of the current character taking action
-ldrb	r1, [r4,#0x0B]	@allegiance byte of the character we are checking
-cmp	r0, r1		@check if same character
-bne	End
-
+ldrb r0, [r6, #0x11] @action taken this turn
+cmp r0, #0x2 @attack
+bne End
+ldrb r0, [r6, #0x0C] @allegiance byte of the current character taking action
+ldrb r1, [r4, #0x0B] @allegiance byte of the character we are checking
+cmp r0, r1 @check if same character
+bne End
+ 
 @check for inventory space, but only if not a player unit
-cmp	r1, #0x40
-blo	SkipInventoryCheck
-
-ldr	r0,=#0x80179D8	@inventory space check routine
-mov	lr, r0
-mov	r0, r4		@attacker
-.short	0xF800
-cmp	r0, #0x04
-bhi	End
+cmp r1, #0x40
+blo SkipInventoryCheck
+ 
+ldr r0, =0x080179D8 @GetUnitItemCount
+mov lr, r0
+mov r0, r4 @attacker
+.short 0xF800
+cmp r0, #0x04
+bhi End
 SkipInventoryCheck:
-
+ 
 @check if killed enemy
-ldrb	r0, [r5,#0x13]	@currhp
-cmp	r0, #0
-bne	End
-
+ldrb r0, [r5, #0x13] @currhp
+cmp r0, #0
+bne End
+ 
 @check for skill
-mov	r0, r4
-ldr	r1, AlchemistID
-ldr	r3, SkillTester
-mov	lr, r3
-.short	0xf800
-cmp	r0, #0x00
-beq	End
-
-@killed enemy, roll skill
-ldr	r0,=#0x80191D0	@skill getter
-mov	lr, r0
-mov	r0, r4		@attacker
-lsr   	r0,#0x1		@divide stat/2
-.short	0xF800
-ldr	r2,=#0x802a52c	@1rn routine
-mov	r1, r4		@attacker
-mov	lr, r2
-.short	0xF800
-cmp	r0, #0x01
-bne	End
-
-@successful roll, give item/money
-Event:
-ldr	r0,=#0x800D07C		@event engine thingy
-mov	lr, r0
-ldr	r0, AlchemistEvent	@this event is just "give gem"
-mov	r1, #0x01		@0x01 = wait for events
-.short	0xF800
-
+mov r0, r4
+ldr r1, AlchemistID
+ldr r3, SkillTester
+mov lr, r3
+.short 0xf800
+cmp r0, #0x00
+beq End
+ 
+@chance = Skill + Luck / 2
+ldr r0, =0x080191D0 @GetUnitSkill
+mov lr, r0
+mov r0, r4
+.short 0xF800
+mov r7, r0 @r7 = Skill
+ 
+ldr r0, =0x08019298 @GetUnitLuck
+mov lr, r0
+mov r0, r4
+.short 0xF800 @r0 = Luck
+lsr r0, r0, #1 @Luck / 2
+add r0, r7 @r0 = Skill + Luck / 2
+ 
+@roll it (r0 = chance, r1 = unit; returns 1 on success)
+mov r1, r4
+ldr r2, =0x0802A52C @BattleRoll1RN
+mov lr, r2
+.short 0xF800
+cmp r0, #0x01
+bne End
+ 
+@successful roll, run the event that gives the random weapon
+ldr r0, =0x0800D07C @CallEvent
+mov lr, r0
+ldr r0, AlchemistEvent @pool event that generates the weapon
+mov r1, #0x01 @0x01 = wait for events
+.short 0xF800
+ 
 End:
-pop	{r0}
-bx	r0
+pop {r4-r7}
+pop {r0}
+bx r0
+ 
+.align 2
 .ltorg
-.align
+ 
 SkillTester:
 @POIN SkillTester
 @WORD AlchemistID

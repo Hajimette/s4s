@@ -117,4 +117,15 @@ WORD 1
 EvenFootedAmount_Link:
 WORD 1
 
+ALIGN 4
+HydrophobicSpdAmount_Link:
+WORD 12
+HydrophobicMovAmount_Link:
+WORD 2
 
+
+ALIGN 4
+NNNBuffAmount_Link:
+WORD 3
+NNNMaxBuff_Link:
+WORD 30

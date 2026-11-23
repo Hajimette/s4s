@@ -1,5 +1,6 @@
 #ifdef _FE8_
 //最小構成を目指したいので、必須事項以外はすべて消す.
+
     #include "EAstdlib.event"
     #include "CustomDefinitions.event"
 //PROTECT $25224
@@ -37,6 +38,7 @@ ALIGN 4
 
 
 //Engine Hacks
+//#include "New Stuff/NewTextRework/Installer.event"
 #include "HoloEmblemDeaths.event"
     #include "Graphics/MasterGraphicsInstaller.event"
     #include "EngineHacks/_MasterHackInstaller.event"

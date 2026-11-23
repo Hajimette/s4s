@@ -399,6 +399,9 @@ Chp3Mercs:
 CHECK_EVENTID 0x78 //Checks if triggered 78
 	SVAL s7 0
 	BEQ 8 sC s7 
+CHECK_DEPLOYED 0x4C
+SVAL s7 0
+	BEQ 8 sC s7
 CAM1 [17,1]
 LOAD1 0 JackChp3 // Jack intro
 STAL 30
@@ -535,6 +538,7 @@ CHECK_EVENTID 0x78 //Checks if triggered 78
 	LABEL 19
 	GOTO 21
 	LABEL 20
+	TILECHANGE 1
 	MOVE 15 0x48 [12,0]
 	ENUN
 	SET_SOMETHING 0x48

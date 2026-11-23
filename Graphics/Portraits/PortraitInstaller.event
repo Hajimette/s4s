@@ -77,7 +77,10 @@ POP
 #define EvilMumei 0xE8
 #define FaunaP 0x6
 #define FaunaAlt 0xDD
+
 #define MikoP 0x7
+#define MikoAlt 0xC9
+
 #define SuiseiP 0x8
 #define SuiseiAlt1 0x49
 
@@ -90,6 +93,8 @@ POP
 #define IrohaFrm2 0xDB
 
 #define SoraP 0x1C
+#define SoraAlt 0xE9
+
 #define KoyoriP 0x27
 #define RushiaP 0xB
 #define RisuP 0x18
@@ -118,6 +123,8 @@ POP
 #define AkiPortrait 0x1A
 #define NenePortrait 0x10
 #define NeneAlt 0x17
+#define NeneAlt1 0xAD
+
 #define MatsuriPortrait 0x19
 #define RushiaAlt 0xD6
 #define KiaraPortrait 0x24
@@ -627,7 +634,18 @@ MikoData:
 #incbin "Dmps/Miko_frames.dmp"
 #incbin "Dmps/Miko_palette.dmp"
 #incbin "Dmps/Miko_minimug.dmp"
-setMugEntry(MikoP, MikoData, 3, 6, 3, 4)
+setMugEntry(MikoAlt, MikoData, 3, 6, 3, 4)
+
+ALIGN 4
+MikoTData:
+#incbin "Dmps/MikoT_mug.dmp"
+#incbin "Dmps/MikoT_frames.dmp"
+#incbin "Dmps/MikoT_palette.dmp"
+#incbin "Dmps/MikoT_minimug.dmp"
+setMugEntry(MikoP, MikoTData, 3, 6, 3, 4)
+
+
+
 
 ALIGN 4
 MumeiAltData:
@@ -683,7 +701,17 @@ SodaData:
 #incbin "Dmps/Soda_frames.dmp"
 #incbin "Dmps/Soda_palette.dmp"
 #incbin "Dmps/Soda_minimug.dmp"
-setMugEntry(SoraP, SodaData, 3, 6, 3, 4)
+setMugEntry(SoraAlt, SodaData, 3, 6, 3, 4)
+
+
+ALIGN 4
+SoraDaleda:
+#incbin "Dmps/SoraDale_mug.dmp"
+#incbin "Dmps/SoraDale_frames.dmp"
+#incbin "Dmps/SoraDale_palette.dmp"
+#incbin "Dmps/SoraDale_minimug.dmp"
+setMugEntry(SoraP, SoraDaleda, 2, 6, 3, 4)
+
 
 ALIGN 4
 KoyoriData:
@@ -978,12 +1006,20 @@ AkiData:
 setMugEntryExtend(AkiPortrait, AkiData, 2, 6, 3, 4, 10, 2, 10, 4)
 
 ALIGN 4
+NeneMData:
+#incbin "Dmps/enen_mug.dmp"
+#incbin "Dmps/enen_frames.dmp"
+#incbin "Dmps/enen_palette.dmp"
+#incbin "Dmps/enen_minimug.dmp"
+setMugEntry(NenePortrait, NeneMData, 2, 6, 4, 4)
+
+ALIGN 4
 NeneData:
 #incbin "Dmps/NeneMorker_mug.dmp"
 #incbin "Dmps/NeneMorker_frames.dmp"
 #incbin "Dmps/NeneMorker_palette.dmp"
 #incbin "Dmps/NeneMorker_minimug.dmp"
-setMugEntry(NenePortrait, NeneData, 4, 6, 4, 4)
+setMugEntry(NeneAlt, NeneData, 4, 6, 4, 4)
 
 ALIGN 4
 NeneAltData:
@@ -991,7 +1027,7 @@ NeneAltData:
 #incbin "Dmps/Nene_frames.dmp"
 #incbin "Dmps/Nene_palette.dmp"
 #incbin "Dmps/Nene_minimug.dmp"
-setMugEntry(NeneAlt, NeneAltData, 3, 6, 3, 4)
+setMugEntry(NeneAlt1, NeneAltData, 3, 6, 3, 4)
 
 ALIGN 4
 MatsuriData:

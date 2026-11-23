@@ -383,6 +383,11 @@ CLEARALL
 LOAD 1 EnemyUnits
 
 ENUT Flag7D
+ClearFatigue(0x35)
+ClearFatigue(0x34)
+ClearFatigue(0x1A)
+ClearFatigue(0x2E)
+ClearFatigue(0x2F)
 	PreparationsThracia
 	FadeBlack
 	CAM1 [2,16]
@@ -399,11 +404,7 @@ LOAD1 1 AyameMapIntro
 STAL 30
 Text(AyameAngery9x)
 CUSA 0x37
-ClearFatigue(0x35)
-ClearFatigue(0x34)
-ClearFatigue(0x1A)
-ClearFatigue(0x2E)
-ClearFatigue(0x2F)
+
 	NoFade
 	ENDA
 

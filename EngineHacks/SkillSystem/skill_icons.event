@@ -1220,5 +1220,32 @@ ORG SkillIcon(GozaruID)
 ORG SkillIcon(SynergyID)
 #incbin "SkillIcons/Synergy.dmp"
 
+ORG SkillIcon(WhiteLionID)
+#incbin "SkillIcons/WhiteLion.dmp"
+
+ORG SkillIcon(TonjokID)
+#incbin "SkillIcons/Tonjok.dmp"
+
+ORG SkillIcon(GigamaxID)
+#incbin "SkillIcons/Ginga.dmp"
+
+ORG SkillIcon(HydrophobicID)
+#incbin "SkillIcons/Hydrophobic.dmp"
+
+ORG SkillIcon(NNNID)
+#incbin "SkillIcons/NNN.dmp"
+
+ORG SkillIcon(DemonStanceID)
+#incbin "SkillIcons/DemonStance.dmp"
+
+ORG SkillIcon(ToleranceID)
+#incbin "SkillIcons/Tolerance.dmp"
+
+ORG SkillIcon(AdrenalineID)
+#incbin "SkillIcons/Adrenaline.dmp"
+
+ORG SkillIcon(CatReflexID)
+#incbin "SkillIcons/CatReflex.dmp"
+
 ORG SkillIcons+0x8000
 

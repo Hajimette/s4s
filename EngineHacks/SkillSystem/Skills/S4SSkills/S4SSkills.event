@@ -7,17 +7,17 @@ BYTE GozaruID
 
 #include "Investigation/Investigation.lyn.event"
 
-#include "Harmless/UtterPanicSkills.event"
-
-
-gTonjokID:
-BYTE TonjokID
-
-#include "Tonjok/Tonjack.event"
-
 ALIGN 4
 Tonjok:
-#include "Tonjok/Tonjok.lyn.event"
+#incbin "Tonjok/Tonjok.dmp"
+POIN SkillTester
+WORD TonjokID
+
+ALIGN 4
+Harmless:
+#incbin "Harmless/Harmless.dmp"
+POIN SkillTester
+WORD HarmlessID
 
 
 ALIGN 4
@@ -30,16 +30,94 @@ POIN SkillTester
 WORD GozaruID
 
 ALIGN 4
-Alchemist:
-//#incbin "Synthesis/despoil.lyn.event"
-//POIN SkillTester
-//WORD AlchemistID
-
-//POIN AlchemistEvent
-#include "Synthesis/SynthesisEvent.event"
-
-ALIGN 4
 Synergy:
 #incbin "Synergy/Synergy.dmp"
 POIN SkillTester
 WORD SynergyID
+
+ALIGN 4
+WhiteLion:
+#incbin "Botan/DefNegate.dmp"
+POIN SkillTester
+WORD WhiteLionID
+
+ALIGN 4
+Gigamax:
+#incbin "Nene/GigamaxNenechi.dmp"
+POIN SkillTester
+WORD GigamaxID
+
+ALIGN 4
+Hydrophobic:
+#incbin "Hydrophobic/Hydrophobic.dmp"
+POIN SkillTester
+WORD HydrophobicID
+
+#include "Hydrophobic/Hydrophobic.lyn.event"
+
+#include "NNN/NNN.lyn.event"
+
+ALIGN 4
+NNNBuffAmount_Link:
+WORD 3
+NNNMaxBuff_Link:
+WORD 30
+
+#include "Hawkeye/Hawkeye.lyn.event"
+
+ALIGN 4
+DemonStance:
+#incbin "DemonStance/DemonStance.dmp"
+POIN SkillTester
+WORD DemonStanceID
+
+ALIGN 4
+Tolerance:
+#incbin "Tolerance/Tolerance.dmp"
+POIN SkillTester
+WORD ToleranceID
+
+ALIGN 4
+Alchemist:
+#incbin "Synthesis/Alchemist.dmp"
+POIN SkillTester
+WORD AlchemistID
+
+POIN AlchemistEvent
+#include "Synthesis/AlchemistEvent.event"
+
+ALIGN 4
+Adrenaline:
+#incbin "Adrenaline/Adrenaline.dmp"
+POIN SkillTester
+WORD AdrenalineID
+
+ALIGN 4
+CatReflex:
+#incbin "CatReflex/CatReflex.dmp"
+POIN SkillTester
+WORD CatReflexID
+
+ALIGN 4
+CatReflexDodge:
+#incbin "CatReflex/CatReflexDodge.dmp"
+POIN SkillTester
+WORD CatReflexID
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
