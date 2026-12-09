@@ -9,6 +9,7 @@
 
 .equ RemoveUnitBlankItems,0x8017984
 .equ GetItemAfterUse, 0x08016AEC
+.equ GetItemAttributes, 0x0801756C
 .equ EventEngine, 0x800D07C
 .equ CurrentUnitFateData, 0x203A958
 
@@ -37,6 +38,22 @@ ldrb r4, [r3, #0x12] @ inventory slot #
 lsl r4, #1 @ 2 bytes per inv slot 
 add r4, #0x1E 
 add r4, r5 @ unit ram address of actual item to load 
+
+@ refuse to run if the item has 0 uses left (unbreakable items excepted)
+ldrb r0, [r4, #1] @ uses 
+cmp r0, #0 
+bne UsesLeft 
+ldrh r0, [r4] @ item (id and uses) 
+blh GetItemAttributes 
+mov r1, #8 @ IA_UNBREAKABLE 
+and r0, r1 
+cmp r0, #0 
+bne UsesLeft 
+mov r0, #0x08 @ boop only: the menu stays open and nothing happens 
+pop {r4-r7} 
+pop {r1} 
+bx r1 
+UsesLeft:
 ldrb r0, [r4] 
 mov r1, r5 
 
@@ -73,7 +90,9 @@ blh RemoveUnitBlankItems
 
 ExitItemSpecialEffect:
 ldr r1, =CurrentUnitFateData	@these four lines copied from wait routine
-mov r0, #0x01 @ Visit @ warning: using 0x1A "Use Item" will cause the item to also be used if it can (eg. vuln will also heal)  
+mov r0, #0x01 @ Wait. Was 0x10 (Visit), which runs the location event of the tile the unit stands on
+@ (ActionVisitAndSeize), so on an escape/seize/village tile it triggered that tile's event.
+@ Do not use 0x1A "Use Item": it would also use the item normally (eg. a vulnerary would also heal).
 strb r0, [r1,#0x11]
 
 @Effect/Idle Routine Return Value (r0 Bitfield):

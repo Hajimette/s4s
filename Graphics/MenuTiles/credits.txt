@@ -1,0 +1,7 @@
+Installer by Citrus, referenced from work by Scraiza and epicer
+
+tmx2tsa.py by Snek w/ edits from Contro
+
+UI_Mapping.tmx by Contro
+
+gbalz77tool by Camdar

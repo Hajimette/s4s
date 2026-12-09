@@ -48,6 +48,9 @@ POP
 #define LuiMorph 0x2F
 #define LuiN 0x15
 #define MelPortrait 0x52
+#define MoonaPortrait 0x21
+
+
 #define OkayuPortrait 0x42
 #define OlliePortrait 0x45
 #define OllieEvil 0xF0
@@ -148,6 +151,10 @@ POP
 #define TamaraPortrait 0x1FB
 #define CarlsonPortrait 0x1FA
 #define KokushibyoPortrait 0x1F9
+#define MatthiasPortrait 0x1F8
+#define Red3StarPortrait 0x1F7
+#define Green3StarPortrait 0x1F6
+#define Blue3StarPortrait 0x1F5
 
 // PegSisters
 #define PhinaPortrait 0xF6
@@ -158,6 +165,7 @@ POP
 //Misc
 //Hatsuru
 #define OrangeGeg 0x55
+
 
 
 //Pending but aligned
@@ -1198,6 +1206,46 @@ EvilMumeiData:
 #incbin "Dmps/MoomEvil_palette.dmp"
 #incbin "Dmps/MoomEvil_minimug.dmp"
 setMugEntryExtend(EvilMumei, EvilMumeiData, 3, 5, 3, 3, 6, 254, 8, 254)
+
+ALIGN 4
+MoonaData:
+#incbin "Dmps/MoonaDale_mug.dmp"
+#incbin "Dmps/MoonaDale_frames.dmp"
+#incbin "Dmps/MoonaDale_palette.dmp"
+#incbin "Dmps/MoonaDale_minimug.dmp"
+setMugEntry(MoonaPortrait, MoonaData, 2, 5, 2, 3)
+
+ALIGN 4
+MatthiasData:
+#incbin "Dmps/Matthias_mug.dmp"
+#incbin "Dmps/Matthias_frames.dmp"
+#incbin "Dmps/Matthias_palette.dmp"
+#incbin "Dmps/Matthias_minimug.dmp"
+setMugEntry(MatthiasPortrait, MatthiasData, 2, 5, 2, 3)
+
+ALIGN 4
+RedStarData:
+#incbin "Dmps/RedStar_mug.dmp"
+#incbin "Dmps/RedStar_frames.dmp"
+#incbin "Dmps/RedStar_palette.dmp"
+#incbin "Dmps/RedStar_minimug.dmp"
+setMugEntry(Red3StarPortrait, RedStarData, 3, 5, 3, 3)
+
+ALIGN 4
+GreenStarData:
+#incbin "Dmps/GreenStar_mug.dmp"
+#incbin "Dmps/GreenStar_frames.dmp"
+#incbin "Dmps/GreenStar_palette.dmp"
+#incbin "Dmps/GreenStar_minimug.dmp"
+setMugEntry(Green3StarPortrait, GreenStarData, 3, 5, 3, 3)
+
+ALIGN 4
+BlueStarData:
+#incbin "Dmps/BlueStar_mug.dmp"
+#incbin "Dmps/BlueStar_frames.dmp"
+#incbin "Dmps/BlueStar_palette.dmp"
+#incbin "Dmps/BlueStar_minimug.dmp"
+setMugEntry(Blue3StarPortrait, BlueStarData, 3, 5, 3, 3)
 
 /*
 ALIGN 4

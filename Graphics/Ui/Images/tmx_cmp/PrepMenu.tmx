@@ -5,7 +5,7 @@
  </tileset>
  <layer id="1" name="Tile Layer 1" width="28" height="12">
   <properties>
-   <property name="PaletteID" type="int" value="0"/>
+   <property name="PaletteID" type="int" value="1"/>
   </properties>
   <data encoding="csv">
 2,3,4,4,4,4,4,4,4,4,47,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,6,

@@ -1,0 +1,27 @@
+// Title screen snow + halo.
+// Include this file from your main buildfile at a point where Event Assembler is writing into free space.
+
+#include "TitleSnow.lyn.event"
+
+ALIGN 4
+TitleHaloGfxTop:
+#incext Png2Dmp "TitleHaloTop.png" --lz77
+
+ALIGN 4
+TitleHaloGfxBot:
+#incext Png2Dmp "TitleHaloBot.png" --lz77
+
+// both halves must use the same palette, so the palette is taken from the top half only
+ALIGN 4
+TitleHaloPal:
+#incext Png2Dmp "TitleHaloTop.png" --palette-only
+
+// Repoint the first two commands of gProcScr_DrawTitleSprites (08AA67FC).
+// Before patching, these should read 080C5431 (DrawTitleSprites_Init+1) and 080C5441 (DrawTitleSprites_Loop+1).
+PUSH
+ORG $AA6800
+POIN TitleSnow_Init
+
+ORG $AA6808
+POIN TitleSnow_Loop
+POP

@@ -1024,3 +1024,11 @@ ALIGN 4
 DeadSoldierStand:
 #incbin "dmp/DeadSoldier.dmp"
 
+ALIGN 4
+MaidenStand:
+#incbin "dmp/MaidenStand.dmp"
+
+
+ALIGN 4
+MaidenWalk:
+#incbin "dmp/MaidenWalk.dmp"

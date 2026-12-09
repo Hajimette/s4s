@@ -1,0 +1,277 @@
+
+//#define NoTransparency
+/*Uncomment the above to disable transparency in the game's menus.
+If you'd only like some things to be transparent, leave this undefined and
+instead remove their specific surrounding ifdef statements.*/
+
+
+PUSH
+ORG 0x5B6470
+// For each color style
+POIN MenuTiles
+POIN MenuTiles
+POIN MenuTiles
+POIN MenuTiles
+
+ORG 0x5B6BB4//Palettes
+#incbin "Tilesets & Palettes/dmp/BluePal.dmp"
+#incbin "Tilesets & Palettes/dmp/RedPal.dmp"
+#incbin "Tilesets & Palettes/dmp/GreenPal.dmp"
+#incbin "Tilesets & Palettes/dmp/GrayPal.dmp"
+
+//Dark Palettes, used in Guide
+#incbin "Tilesets & Palettes/dmp/BluePal.dmp"
+#incbin "Tilesets & Palettes/dmp/RedPal.dmp"
+#incbin "Tilesets & Palettes/dmp/GreenPal.dmp"
+#incbin "Tilesets & Palettes/dmp/GrayPal.dmp"
+
+ORG 0xA1738C//MMB Palettes
+#incbin "Tilesets & Palettes/dmp/BluePal.dmp"
+#incbin "Tilesets & Palettes/dmp/RedPal.dmp"
+#incbin "Tilesets & Palettes/dmp/GreenPal.dmp"
+
+POP
+
+PUSH
+ORG 0xA1742C
+#incbin "Uncompressed/dmp/Terrain.dmp" //7x6
+#ifdef NoTransparency
+	ORG 0x8D01A
+	BYTE $00 $20
+#endif
+
+ORG 0xA1C8B4
+#incbin "Uncompressed/dmp/Unit Menu.dmp" //30x20
+#ifdef NoTransparency
+	ORG 0x91AB8
+	BYTE $00 $20
+#endif
+
+ORG 0xA17744
+#incbin "Uncompressed/dmp/One Line Objective.dmp" //11x4
+
+ORG 0xA176BC
+#incbin "Uncompressed/dmp/Two Line Objective.dmp" //11x6
+
+ORG 0x5A09A8
+#incbin "Uncompressed/dmp/Short Forecast.dmp" //10x16. Player side is PaletteID 0, enemy side is PaletteID 1.
+
+ORG 0x5A0AEC
+#incbin "Uncompressed/dmp/Tall Forecast.dmp" //10x20. Palettes same as above.
+
+ORG 0x5A0D4C
+#incbin "Uncompressed/dmp/Steal.dmp" //12x13
+
+ORG 0xA2C5A8
+#incbin "Uncompressed/dmp/Sound Room Song List.dmp" //18x14
+
+#ifdef NoTransparency
+	ORG 0xAF744
+	BYTE $00 $20
+#endif
+
+ORG 0xA2C4C8
+#incbin "Uncompressed/dmp/Sound Room Player.dmp" //10x11
+
+ORG 0xA173EC
+#incbin "Uncompressed/dmp/Trade Window Top Left.dmp" //6x3
+
+ORG 0xD7F92
+#incbin "Uncompressed/dmp/Trade Window Top Right.dmp" //4x3, unheadered, unreversed. PaletteID 1.
+
+ORG 0xDA2F4
+#incbin "Uncompressed/dmp/Auto Box.dmp" //4x12, unheadered, unreversed. PaletteID 1.
+
+ORG 0xB1C84
+POIN OptionsMenuTSA //30x18, compressed.
+
+/*
+ORG 0x8E07C
+POIN StatusScreenTSA //30x14, compressed.
+//Box for player count is PaletteID 1, enemy count is PaletteID 2, everything else is 0
+#ifdef NoTransparency
+	ORG 0x8E3AC
+	BYTE $00 $20
+#endif
+*/
+
+ORG 0xCEEFC
+POIN GuideTSA //30x18, compressed.
+#ifdef NoTransparency
+	ORG 0xCEF14
+	BYTE $00 $20 //disable transparency
+#endif
+
+ORG 0x95EB8
+POIN PrepMenuTSA //28x12, compressed. Gray area is PaletteID 3, everything else is PaletteID 0
+
+ORG 0x95EAC
+POIN PrepMenuHeaderTSA //14x4, compressed.
+
+ORG 0x9A8E0
+POIN PrepMenuUnitListTSA //32x20, compressed.
+ORG 0x9A8A0
+SHORT 0x46C0 0x46C0 // clear out extra tiles
+
+ORG 0x98D78
+POIN PrepMenuItemsTSA //32x20, compressed.
+ORG 0x995C0
+POIN PrepMenuItemsTSA
+ORG 0x99C40
+POIN PrepMenuItemsTSA
+
+ORG 0x99C4C
+POIN PrepMenuItemsSecondUnitTSA //15x12, compressed.
+
+ORG 0x9C804
+POIN PrepMenuUseTSA //32x20, compressed.
+ORG 0x9C65C
+SHORT 0x46C0 0x46C0 // clear out extra tiles
+
+ORG 0xB4E04
+POIN ShopPortraitWindowTSA //8x8, compressed.
+
+ORG 0x9DC38
+POIN SupplyMenuTSA //32x20, compressed.
+ORG 0x9F0C8
+POIN SupplyMenuTSA
+
+ORG 0x9DC44
+POIN SupplyPortraitWindowTSA //6x8, compressed.
+
+
+ORG 0xA14D8
+POIN SupportArmyListTSA //28x14, compressed.
+
+ORG 0xA2420
+POIN SupportConversationListTSA //30x20, compressed.
+ORG 0xA2AA0
+POIN SupportConversationListTSA
+
+ORG 0xAC19C
+POIN DifficultySelectTSA //13x12, compressed
+
+ORG 0x8C70C
+POIN MMBTSA
+
+ORG 0xA1B1FC
+POIN FundsGraphic
+
+/*
+
+ORG 0xA1DD0C
+POIN SupportMenuGraphic
+ORG 0xA1D7DC
+POIN MenuDecoR
+
+ORG 0xA1E0D8
+POIN SupportMenuGraphicPal
+
+ORG 0xA1B638
+POIN FundsGraphicPal
+
+ORG 0x5B6C14
+POIN MenuDecorPal
+*/
+
+POP
+/*
+ALIGN 4
+SupportMenuGraphicPal:
+#incbin "SupportMenuGraphic.pal.dmp"
+
+ALIGN 4
+MenuDecorPal:
+#incbin "MenuDecorPal.pal.dmp"
+
+ALIGN 4
+FundsGraphicPal:
+#incbin "FundsGraphic.pal.dmp"
+
+ALIGN 4
+MenuDecoR:
+#incbin "MenuDecoR.dmp"
+
+ALIGN 4
+SupportMenuGraphic:
+#incbin "SupportMenuGraph.dmp"
+
+*/
+
+
+
+ALIGN 4
+FundsGraphic:
+#incbin "FundsGraphic.dmp"
+
+ALIGN 4
+GuideTSA:
+#incbin "Compressed/dmp/Guide_compressed.dmp"
+
+ALIGN 4
+PrepMenuTSA:
+#incbin "Compressed/dmp/Prep Menu_compressed.dmp"
+
+ALIGN 4
+PrepMenuHeaderTSA:
+#incbin "Compressed/dmp/Prep Menu Header_compressed.dmp"
+
+ALIGN 4
+PrepMenuUnitListTSA:
+#incbin "Compressed/dmp/Prep Menu Unit List_compressed.dmp"
+
+ALIGN 4
+PrepMenuItemsTSA:
+#incbin "Compressed/dmp/Prep Menu Items_compressed.dmp"
+
+ALIGN 4
+PrepMenuItemsSecondUnitTSA:
+#incbin "Compressed/dmp/Prep Menu Items Second Unit_compressed.dmp"
+
+ALIGN 4
+PrepMenuUseTSA:
+#incbin "Compressed/dmp/Prep Menu Use_compressed.dmp"
+
+ALIGN 4
+OptionsMenuTSA:
+#incbin "Compressed/dmp/Options Menu_compressed.dmp"
+
+/*
+ALIGN 4
+StatusScreenTSA:
+#incbin "Compressed/dmp/Status Screen_compressed.dmp"
+*/
+
+ALIGN 4
+ShopPortraitWindowTSA:
+#incbin "Compressed/dmp/Shop Portrait Window_compressed.dmp"
+
+ALIGN 4
+SupplyMenuTSA:
+#incbin "Compressed/dmp/Supply_compressed.dmp"
+
+ALIGN 4
+SupplyPortraitWindowTSA:
+#incbin "Compressed/dmp/Supply Portrait Window_compressed.dmp"
+
+ALIGN 4
+SupportArmyListTSA:
+#incbin "Compressed/dmp/Support Army List_compressed.dmp"
+
+ALIGN 4
+SupportConversationListTSA:
+#incbin "Compressed/dmp/Support Conversation List_compressed.dmp"
+
+ALIGN 4
+DifficultySelectTSA:
+#incbin "Compressed/dmp/Difficulty Select_compressed.dmp"
+
+ALIGN 4
+MMBTSA:
+#incbin "Uncompressed/dmp/MMB.dmp"
+
+
+
+ALIGN 4
+MenuTiles:
+#incext Png2Dmp --lz77 "MenuTiles.png"

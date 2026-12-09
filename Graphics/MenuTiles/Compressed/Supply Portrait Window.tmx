@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="6" height="8" tilewidth="8" tileheight="8" infinite="0" nextlayerid="2" nextobjectid="1">
+ <tileset firstgid="1" name="MenuTiles" tilewidth="8" tileheight="8" tilecount="128" columns="16">
+  <image source="../MenuTiles.png" width="128" height="64"/>
+ </tileset>
+ <layer id="1" name="Tile Layer 1" width="6" height="8">
+  <properties>
+   <property name="PaletteID" type="int" value="0"/>
+  </properties>
+  <data encoding="csv">
+17,18,19,20,2147483747,6,
+24,25,15,15,15,16,
+12,15,15,15,15,16,
+12,15,15,15,15,16,
+12,15,15,15,15,16,
+12,15,15,15,15,16,
+12,100,101,101,102,16,
+27,28,29,30,31,32
+</data>
+ </layer>
+</map>

@@ -30,9 +30,9 @@
 
 //#define Chapter11 0xB
 
-#define Chapter12 0xC
+#define Chapter11B 0xC
 
-#define Chapter13 0xD
+#define Chapter12 0xD
 
 //#define Chapter14 0xE
 
@@ -111,7 +111,7 @@
 #define Chapter9xEvent 0x2D //9x
 #define Chapter10Event 0x33 //Interlude
    #define Chapter10Inn 0x33
-#define Chapter11Event 0x37
+#define Chapter11BEvent 0x37
 #define Chapter12Event 0x3B
 #define Chapter13Event 0x41
 #define Chapter14Event 0x47

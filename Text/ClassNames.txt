@@ -360,11 +360,11 @@ Mahou Girl[X]
 Magical girls who mastered all[N]
 kinds of magic (and axes). [X]
 
-## MaidName
-Maid [X]
+## MaidClassName
+Maid[X]
 
-## MaidDesc
-A common maid who has [N]
+## MaidClassDesc
+A common maid who has[N]
 taken up arms.[X]
 
 ## GoreName

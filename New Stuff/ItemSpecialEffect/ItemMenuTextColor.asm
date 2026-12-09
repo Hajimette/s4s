@@ -7,10 +7,12 @@
 .endm
 .equ CurrentUnit, 0x3004E50
 .equ CheckEventId,0x8083da8
+.equ GetItemAttributes, 0x0801756C
 
 push {r4-r7, lr}
 
 mov r7, r0 @ some ram address that vanilla uses 
+mov r6, r1 @ keep the item (id and uses)
 @r1 is item durability & id 
 
 mov r3, #0
@@ -38,6 +40,22 @@ mov lr, r3
 
 cmp r0, #1 
 bne Vanilla
+
+@ a table item with 0 uses left stays grey (unbreakable items excepted)
+lsr r0, r6, #8 
+mov r1, #0xFF 
+and r0, r1 @ uses 
+cmp r0, #0 
+bne SetUsable
+mov r0, r6 @ item 
+ldr r3, =GetItemAttributes 
+mov lr, r3 
+.short 0xf800 
+mov r1, #8 @ IA_UNBREAKABLE 
+and r0, r1 
+cmp r0, #0 
+beq Vanilla @ 0 uses and breakable: do not force it usable
+SetUsable:
 mov r2, #1 
 mov r8, r2 
 Vanilla:

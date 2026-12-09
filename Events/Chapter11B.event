@@ -1,5 +1,5 @@
 ALIGN 4
-SetChapterEvents(Chapter11Event, PointerList)
+SetChapterEvents(Chapter11BEvent, PointerList)
 
 PointerList:
 	POIN TurnBasedEvents
@@ -47,12 +47,70 @@ Tutorial:
 	END_MAIN
 
 Units1:
-UNIT Amelia 0x1 Amelia Level(1,Ally,False) [33,1] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT Amelia 0x1 Amelia Level(1,Ally,False) [23,3] 0x0 0x0 0x0 0x0 [0,0] NoAI
 	UNIT
 
 EnemyUnits:
 UNIT 0xFC 0x87 0x53 Level(1,Enemy,True) [5,17] 0x0 0x0 0x0 0x0 [0x0] NoAI
 	UNIT
+
+Cutscene11BUnits:
+UNIT Amelia 0x1 Amelia Level(1,Ally,False) [22,0] 0x0 0x0 1 REDA23R3 [0,0] NoAI
+UNIT 0x2 0x1 Amelia Level(1,Ally,False) [22,0] 0x0 0x0 1 REDA22R4 [0,0] NoAI
+UNIT 0x14 0x1 Amelia Level(1,Ally,False) [22,0] 0x0 0x0 1 REDA21R3 [0,0] NoAI
+UNIT 0x5 0x1 Amelia Level(1,Ally,False) [22,0] 0x0 0x0 1 REDA22R2 [0,0] NoAI
+UNIT
+
+Chp11BOpVillagers:
+UNIT 0xFC 0x87 Amelia Level(1,NPC,False) [19,24] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x6F Amelia Level(1,NPC,False) [21,22] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x6f Amelia Level(1,NPC,False) [29,18] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x70 Amelia Level(1,NPC,False) [24,18] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x6E Amelia Level(1,NPC,False) [23,18] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x87 Amelia Level(1,NPC,False) [20,24] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x87 Amelia Level(1,NPC,False) [22,23] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x87 Amelia Level(1,NPC,False) [28,19] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0xC7 Amelia Level(1,Enemy,False) [23,19] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x87 Amelia Level(1,NPC,False) [14,23] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xFC 0x6F Amelia Level(1,NPC,False) [13,23] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT
+
+MumeiIntro:
+UNIT 0x3 0xD Amelia Level(1,NPC,False) [25,19] 0x0 0x0 1 REDA24R19 [0,0] NoAI
+UNIT
+
+FaunaIntro:
+UNIT 0x4 0x1A Amelia Level(1,NPC,False) [25,23] 0x0 0x0 1 REDA24R20 [0,0] NoAI
+UNIT
+
+Pelagiab4:
+UNIT 0xB1 0xCC Amelia Level(1,NPC,False) [7,5] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xCC Amelia Level(1,NPC,False) [7,7] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xCC Amelia Level(1,NPC,False) [9,7] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xCC Amelia Level(1,NPC,False) [12,4] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB3 0x71 Amelia Level(1,NPC,False) [5,5] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0x1A Amelia Level(1,NPC,False) [5,7] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0x2E Amelia Level(1,NPC,False) [9,9] 0x0 0x0 0x0 0x0 [0,0] NoAI
+
+UNIT
+
+MatthiasIntro:
+UNIT 0xB2 0x6F Amelia Level(1,NPC,False) [5,4] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT
+
+Pekoland11BCutscene:
+UNIT 0xB1 0xBF Amelia Level(1,Enemy,False) [5,2] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0x4 Amelia Level(1,Enemy,False) [5,6] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0x18 0x8 Amelia Level(1,Enemy,False) [6,1] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xBC Amelia Level(1,Enemy,False) [8,2] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0x4 Amelia Level(1,Enemy,False) [8,4] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xB Amelia Level(1,Enemy,False) [8,6] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT 0xB1 0xC0 Amelia Level(1,Enemy,False) [7,7] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT
+
+Brigand11BCutscene:
+UNIT 0xE4 0x41 Amelia Level(1,Enemy,False) [22,25] 0x0 0x0 0x0 0x0 [0,0] NoAI
+UNIT
 
 Traps1:
 	ENDTRAP
@@ -63,11 +121,41 @@ Traps2:
 	ALIGN 4
 
 BeginningScene:
-CAM1 [33,1]
+CALL PekolandGeneralsCutscene
+LOAD2 0 Cutscene11BUnits
+LOAD1 0 Chp11BOpVillagers
 STAL 60
-	LOAD1 0x1 EnemyUnits
-	ENUN
-	GotoPrepScreen
+Text(Chp11BOpText)
+CAM1 [23,21]
+Text(Chp11BOpText2)
+CUMO [25,19]
+STAL 60
+CURE
+LOAD2 0 MumeiIntro
+ENUN
+MusicChange(0x3)
+PlayEmotionEffect(0x3,QuestionEffect)
+STAL 45
+Text(Chp11BMumeiIntro)
+LOAD2 0 FaunaIntro
+ENUN
+PlayEmotionEffect(0x4,AngryEffect)
+STAL 90
+FadeOutMusic
+Text(Chp11BFaunaIntro)
+ENUN
+CAM1 [13,24]
+STAL 120
+Text(Random11bVillager)
+LOAD1 0 Brigand11BCutscene
+STAL 60
+FadeBlack
+CLEARALL
+LOAD1 0x1 EnemyUnits
+CAM1 [33,2]
+FadeBackBlack
+
+PreparationsThracia
 	ENDA
 
 
@@ -77,3 +165,43 @@ EndingScene:
 	MNC2 13
 	NoFade
 	ENDA
+
+
+PekolandGeneralsCutscene:
+LOMA 0x43
+CAM1 [5,4]
+LOAD1 0 Pelagiab4
+LOAD1 0 MatthiasIntro
+FadeBackBlack
+STAL 15
+MOVE 5 0xB3 [3,9]
+Location(Pelagia11BLoc)
+ENUN
+DISA_IF 0xB3
+STAL 30
+Text(AquaPel11B)
+STAL 30
+FADI 6
+CLEARALL
+LOAD1 0 MatthiasIntro
+MusicChange(0x33)
+LOMA 0x44
+CAM1 [7,4]
+LOAD1 0 Pekoland11BCutscene
+CUSE 0xB2
+FADU 6
+STAL 120
+Text(MatthiasPekoland)
+CUMO [6,1]
+STAL 60
+CURE
+Text(MoonaIntro)
+FADI 6
+FadeOutMusic
+LOMA 0xC
+CLEARALL
+CAM1 [33,1]
+FadeBackBlack
+
+ENDA
+

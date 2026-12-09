@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="15" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="2" nextobjectid="1">
+ <tileset firstgid="1" name="05001205" tilewidth="16" tileheight="16" tilecount="1024" columns="32">
+  <image source="05001205.png" trans="ffffff" width="512" height="512"/>
+ </tileset>
+ <layer id="1" name="Tile Layer 1" width="15" height="10">
+  <properties>
+   <property name="Anims1" value="0x0"/>
+   <property name="Anims2" value="0x0"/>
+   <property name="ChapterID" value="0x43"/>
+   <property name="Main" value=""/>
+   <property name="MapChangesID" value="0x0"/>
+   <property name="MapID" value="0xDB"/>
+   <property name="ObjectType" value="0xB"/>
+   <property name="PaletteID" value="0x10"/>
+   <property name="TileConfig" value="0xA"/>
+  </properties>
+  <data>
+   <tile gid="129"/>
+   <tile gid="132"/>
+   <tile gid="133"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="132"/>
+   <tile gid="133"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="40"/>
+   <tile gid="266"/>
+   <tile gid="266"/>
+   <tile gid="272"/>
+   <tile gid="7"/>
+   <tile gid="38"/>
+   <tile gid="129"/>
+   <tile gid="164"/>
+   <tile gid="165"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="164"/>
+   <tile gid="165"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="40"/>
+   <tile gid="300"/>
+   <tile gid="300"/>
+   <tile gid="303"/>
+   <tile gid="269"/>
+   <tile gid="38"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="40"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="301"/>
+   <tile gid="38"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="5"/>
+   <tile gid="7"/>
+   <tile gid="10"/>
+   <tile gid="11"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="67"/>
+   <tile gid="202"/>
+   <tile gid="38"/>
+   <tile gid="129"/>
+   <tile gid="321"/>
+   <tile gid="322"/>
+   <tile gid="322"/>
+   <tile gid="322"/>
+   <tile gid="324"/>
+   <tile gid="170"/>
+   <tile gid="66"/>
+   <tile gid="42"/>
+   <tile gid="43"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="99"/>
+   <tile gid="37"/>
+   <tile gid="38"/>
+   <tile gid="129"/>
+   <tile gid="385"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="356"/>
+   <tile gid="37"/>
+   <tile gid="98"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="101"/>
+   <tile gid="7"/>
+   <tile gid="129"/>
+   <tile gid="385"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="388"/>
+   <tile gid="37"/>
+   <tile gid="66"/>
+   <tile gid="129"/>
+   <tile gid="65"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="257"/>
+   <tile gid="129"/>
+   <tile gid="385"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="355"/>
+   <tile gid="388"/>
+   <tile gid="37"/>
+   <tile gid="98"/>
+   <tile gid="129"/>
+   <tile gid="97"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="289"/>
+   <tile gid="129"/>
+   <tile gid="417"/>
+   <tile gid="419"/>
+   <tile gid="419"/>
+   <tile gid="419"/>
+   <tile gid="420"/>
+   <tile gid="70"/>
+   <tile gid="102"/>
+   <tile gid="103"/>
+   <tile gid="102"/>
+   <tile gid="236"/>
+   <tile gid="103"/>
+   <tile gid="7"/>
+   <tile gid="3"/>
+   <tile gid="4"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+   <tile gid="129"/>
+  </data>
+ </layer>
+</map>

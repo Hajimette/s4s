@@ -104,6 +104,7 @@ Mumei Variant
 Fatman:
 Jack (OC 44)
 Nougalas (OC 39)
+Matthias (OC 85)
 
 Krya - Hatsuru, Backer, Garytop
 
@@ -145,6 +146,9 @@ F!Seraph Knight Alt - Nokitrix, Hatsuru, Nuramon, Garytop, Tezuka, TastaPasta
 F!Sage (Tamara) - VelvetKitsune, Hatsuru
 F!Sage (Nousagi Head) - Nokitrix, Hatsuru, Garytop, Plant_Academy, HyperGammaSpaces
 F!Assassin - Nokitrix, Hatsuru, Raymond
+2 Star General - Nokitrix, Hatsuru, Obsidian_Daddy
+3 Star General - Nokitrix, Hatsuru, Obsidian_Daddy, Plant_Academy, Nuramon, UltraFenix
+
 
 Map Sprites:
 Ronin- Hatsuru, Base by FEGirls

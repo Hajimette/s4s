@@ -149,6 +149,11 @@
 [LoadRandall] = [LoadFace][0xFF][0x1]
 [LoadBrigand] = [LoadFace][0x4C][0x1]
 [LoadKokushibyo] = [LoadFace][0xF9][0x2]
+[LoadMatthias] = [LoadFace][0xF8][0x2]
+[Load3StarRed] = [LoadFace][0xF7][0x2]
+[Load3StarGreen] = [LoadFace][0xF6][0x2]
+[Load3StarBlue] = [LoadFace][0xF5][0x2]
+
 
 // NPCs
 [LoadMan] = [LoadFace][0x5A][0x1]

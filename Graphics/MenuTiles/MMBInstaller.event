@@ -1,0 +1,6 @@
+PUSH
+//find the address where your MMB is installed in builder and put it here.
+//make sure to resize it properly!
+ORG 0x[your address here]
+#incbin "Uncompressed/dmp/MMB.dmp"
+POP
