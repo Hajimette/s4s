@@ -155,6 +155,7 @@ POP
 #define Red3StarPortrait 0x1F7
 #define Green3StarPortrait 0x1F6
 #define Blue3StarPortrait 0x1F5
+#define GiovannyPortrait 0x1F4
 
 // PegSisters
 #define PhinaPortrait 0xF6
@@ -1246,6 +1247,14 @@ BlueStarData:
 #incbin "Dmps/BlueStar_palette.dmp"
 #incbin "Dmps/BlueStar_minimug.dmp"
 setMugEntry(Blue3StarPortrait, BlueStarData, 3, 5, 3, 3)
+
+ALIGN 4
+GiovannyPortraitData:
+#incbin "Dmps/Giovanny_mug.dmp"
+#incbin "Dmps/Giovanny_frames.dmp"
+#incbin "Dmps/Giovanny_palette.dmp"
+#incbin "Dmps/Giovanny_minimug.dmp"
+setMugEntry(GiovannyPortrait, GiovannyPortraitData, 3, 4, 3, 2)
 
 /*
 ALIGN 4

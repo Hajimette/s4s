@@ -28,8 +28,13 @@ OniNPCEscapeTable:
 EscapePointEntry(2,17,EscapeDown)
 EscapePointTerminator
 
+TrailofTearsEscapeTable:
+EscapePointEntry(3,0,EscapeUp)
+EscapePointTerminator
+
 
 SetNPCEscapePoint(Prologue,PrologueNPCEscapeTable)
 SetNPCEscapePoint(0xA, OniNPCEscapeTable)
 
 SetEnemyEscapePoint(Chapter2,Chp2NPCEscapeTable)
+SetNPCEscapePoint(0xC, TrailofTearsEscapeTable)

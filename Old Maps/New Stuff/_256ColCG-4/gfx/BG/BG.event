@@ -73,7 +73,7 @@ WORD 0x0894F4AC 0x08953538 0x089539EC
 WORD 0x08953AEC 0x089584A4 0x08958958
 WORD 0x08958A58 0x0895D1A8 0x0895D65C
 WORD 0x0 0x0 0x0  
-WORD 0x0 0x0 0x0                                    // Not sure what this is used for. 0x35
+POIN AmeDeadImage; WORD 0x0; POIN AmeDeadPal                                    // Not sure what this is used for. 0x35
 WORD 0x0 0x0 0x0                                    // ID used for random BG. 0x36
 POIN Aqua256Image; WORD 0x0; POIN Aqua256Pal      // TSA == 0 indicates 256-colour BGs. 38
 POIN Kronii256Image; WORD 0x0; POIN Kronii256Pal
@@ -93,7 +93,7 @@ WORD 0x0 0x0 0x0
 WORD 0x0 0x0 0x0 
 WORD 0x0 0x0 0x0 
 WORD 0x0 0x0 0x0 
-WORD 0x0 0x0 0x0
+WORD 0x0 0x0 0x0 //Free
 WORD 0x0 0x0 0x0
 WORD 0x0 0x0 0x0
 WORD 0x0 0x0 0x0
@@ -115,6 +115,13 @@ SetConvoBackground(CaveDark, CaveDarkImage, CaveDarkTSA, CaveDarkPal)
 SetConvoBackground(SnowVillage, SnowVillageImage, SnowVillageTSA, SnowVillagePal)
 SetConvoBackground(RuinedVillage, RuinedVillageImage, RuinedVillageTSA, RuinedVillagePal)
 
+ALIGN 4 
+AmeDeadImage:
+#incbin "AmeDead.dmp"
+
+ALIGN 4
+AmeDeadPal:
+#incbin "AmeDead.pal.dmp"
 
 ALIGN 4
 Aqua256Image:

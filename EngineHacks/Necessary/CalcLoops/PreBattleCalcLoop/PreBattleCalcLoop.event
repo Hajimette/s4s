@@ -53,6 +53,7 @@ POIN WhiteLion
 POIN GozaruSkill
 POIN CatReflex
 POIN Investigation
+POIN CivilizationCheck
 #ifdef ENABLE_GBA_LETHALITY
 POIN LethalitySkill 
 #else

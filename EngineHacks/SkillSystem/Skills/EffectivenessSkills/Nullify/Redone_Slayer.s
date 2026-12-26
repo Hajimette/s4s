@@ -9,6 +9,7 @@
 .equ SlayerID, SkillTester+4
 .equ NullifyID, SlayerID+4
 .equ SlayerTable, NullifyID+4
+.equ CivilizationFunc, SlayerTable+4 @POIN CivilizationCheck, appended after POIN SlayerTable
 
 push	{r4-r6,r14}
 mov		r4,r0
@@ -53,7 +54,12 @@ bne		RetFalse
 ldrb	r0,[r6,#1]			@multiplier
 b		GoBack
 RetFalse:
-mov		r0,#0
+@Slayer does not apply: let Civilization decide (it returns 0 when it does not apply either)
+mov		r0,r4
+mov		r1,r5
+ldr		r3,CivilizationFunc
+mov		r14,r3
+.short	0xF800
 GoBack:
 pop		{r4-r6}
 pop		{r1}

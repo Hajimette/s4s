@@ -1,11 +1,8 @@
-.thumb
 .equ AdrenalineID, SkillTester+4
 
-push {r4-r7,lr}
+.thumb
 
-@goes in the battle loop AFTER the stat routines.
-@r0 is the unit being calculated
-@r1 is its opponent
+push {r4-r7,lr}
 
 mov r4, r0
 
@@ -18,7 +15,6 @@ cmp r4, r1
 bne Done
 IsBattleUnit:
 
-
 ldr r3, SkillTester
 mov lr, r3
 mov r0, r4
@@ -28,33 +24,28 @@ cmp r0, #0
 beq Done
 
 
-ldrb r0, [r4, #0x12] @max HP
-ldrb r1, [r4, #0x13] @current HP
-sub r0, r0, r1
-lsr r0, r0, #1
-lsl r5, r0, #1 @r5 = bonus
+ldrb r0, [r4, #0x12] 
+ldrb r1, [r4, #0x13] 
+sub r5, r0, r1 @r5 = bonus
 cmp r5, #0
-beq Done
+ble Done 
 
-
-ldrb r0, [r4, #0x14] @Str
+ldrb r0, [r4, #0x14] 
 add r0, r5
 strb r0, [r4, #0x14]
-ldrb r0, [r4, #0x16] @Spd
+mov r3, #0x3A 
+ldrb r0, [r4, r3]
+add r0, r5
+strb r0, [r4, r3]
+ldrb r0, [r4, #0x16] 
 add r0, r5
 strb r0, [r4, #0x16]
 
 
-mov r1, #0x4c @this unit's weapon ability word
-ldr r1, [r4, r1]
-mov r2, #0x42
-tst r1, r2
-bne SkipAttack
 mov r3, #0x5A
 ldrh r0, [r4, r3]
 add r0, r5
 strh r0, [r4, r3]
-SkipAttack:
 
 
 mov r3, #0x5E

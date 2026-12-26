@@ -1849,7 +1849,7 @@ stat into physical damage at 1[N]
 range when holding a wind tome.[X]
 
 ## SD_Gozaru
-Way of the Gozaru: If 3 enemies are[N]
+Way of the Gozaru: If 3+ enemies are[N]
 in two spaces, add (Spd/2) to damage.[X]
 
 ## SD_Alchemist
@@ -1880,9 +1880,9 @@ and +12 Speed when raining or[N]
 near water in 4 tiles.[X]
 
 ## SD_NNN
-NNN: Risu gains +3 SKL/SPD for[N]
-the chapter after defeating an[N]
-enemy. Max 30, decreases by turn.[X]
+NNN: If Risu defeats an enemy[N]
+on player phase, gain +3 SKL/SPD.[N]
+Max 30, decreases by 1 each turn.[X]
 
 ## SD_DemonStance
 Demon Stance: If Ayame has both[N]
@@ -1899,6 +1899,11 @@ Adrenaline: +2 Atk and Speed[N]
 for every HP lost/2.[X]
 
 ## SD_CatReflex
-Cat Reflex: Zeta always[N]
-dodges the first enemy[N]
-strike during combat.[X]
+Cat Reflex: If Zeta is in range[N]
+of 3 enemies in two tiles,[N]
+always dodges the first attack.[X]
+
+## SD_NatureForce
+Nature: While inside forests,[N]
+Fauna gains +2 Mov and moves[N]
+again after defeating an enemy.[X]

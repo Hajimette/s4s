@@ -559,9 +559,12 @@ Kensei[X]
 Unparalled swordfighters with[N]
 swift killing blows.[X]
 
+## CarriageName
+Carriage[X]
 
-
-
+## CarriageDesc
+A carriage full of[N]
+helpless civilians.[X]
 
 
 

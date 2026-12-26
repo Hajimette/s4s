@@ -2,8 +2,8 @@ INLINE PersonalSkillTable,Skill
 None,0x0
 0x01 Amelia,InvestigationID
 0x02 Reine,TonjokID
-0x03 Mumei,RallyDefID
-0x04 Fauna,SealStrID
+0x03 Mumei,CivilizationID
+0x04 Fauna,ForestGaleID
 0x05 Miko,ParagonID
 0x06 Suisei,AdrenalineID
 0x07 Baelz,ParagonID

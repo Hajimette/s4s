@@ -449,7 +449,7 @@ SkillDescription(DemonStanceID,SD_DemonStance)
 SkillDescription(ToleranceID,SD_Tolerance)
 SkillDescription(AdrenalineID,SD_Adrenaline)
 SkillDescription(CatReflexID,SD_CatReflex)
-
+SkillDescription(ForestGaleID,SD_NatureForce)
 
 
 

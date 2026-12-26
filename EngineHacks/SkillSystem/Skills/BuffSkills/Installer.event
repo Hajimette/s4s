@@ -129,3 +129,7 @@ NNNBuffAmount_Link:
 WORD 3
 NNNMaxBuff_Link:
 WORD 30
+
+ALIGN 4
+NatureMovAmount_Link:
+WORD 2

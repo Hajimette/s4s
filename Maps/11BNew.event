@@ -26,17 +26,17 @@ ALIGN 4
 MapData:
   #incbin "11BNew_data.dmp"
 
-SetChapterData(12, 0x01, 0, 0x01, 0x01, 0x35, MapData, 0x1, 0x0, 0x0)
+SetChapterData(12, 0x01, 0, 0x01, 0x01, 0x35, MapData, 0x1, 0x0, 0x5)
 
 ALIGN 4
 Map_Change_0:
-  SHORT $C $90 $194
+  SHORT $C $90 $114
 
 ALIGN 4
 MapChangesData:
   TileMap(0, 17, 8, 3, 1, Map_Change_0)
   TileMapEnd
 
-SetTileChanges(0x0, MapChangesData)
+SetTileChanges(0x5, MapChangesData)
 
 }

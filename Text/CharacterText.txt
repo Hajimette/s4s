@@ -578,3 +578,11 @@ Kokushibyo[X]
 ## KokushibyoDesc
 A mercenary hired by Pekoland.[N]
 Finally found the cache.[X]
+
+## GioName
+Giovanny[X]
+
+## GioDesc
+A leader of a brigand troop[N]
+inside the Neutral Zone.[N]
+Bloodthirsty and unreasonable.[X]

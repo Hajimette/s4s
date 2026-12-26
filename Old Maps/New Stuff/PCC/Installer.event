@@ -114,8 +114,15 @@ SetUnitPCC(Ninomae,3)
 SetUnitPCC(Neko,3)
 SetUnitPCC(Aqua_20,5)
 SetUnitPCC(Aqua_13,3)
+SetUnitPCC(0x48,6)
 SetUnitPCC(0x4B,2) //Randall
+SetUnitPCC(0x4E,2)
+SetUnitPCC(0x4F,2)
 SetUnitPCC(0x50,3)
+SetUnitPCC(0x51,3)
+
+//Normies
+SetUnitPCC(0x7C,1)
 
 //Deadlords
 SetUnitPCC(Lui_Deadlord,5)

@@ -8,6 +8,12 @@
 // Alchemist (koyori skill but skl/4)
 #define AlchemistID 204
 
+// Civilization
+#define CivilizationID 40
+
+//Nature
+#define ForestGaleID 32
+
 // Reine unlucky skill
 #define TonjokID 157
 
@@ -869,7 +875,7 @@
 
 //Chaos Style: AS +3 during combat with a physical weapon against a foe armed with magic or vice versa.
 //By Jopettajah
-#define ChaosStyleID 32
+#define ChaosStyleID 255
 
 //Dragonskin: Halve damage taken
 //By Jopettajah
@@ -986,7 +992,7 @@
 
 //Enrage: Inflict berserk status. (Skill% activation)
 //By Sme
-#define EnrageID 40
+#define EnrageID 255
 
 //Flare: Halve enemy resistance. (Skill% activation)
 //By Sme

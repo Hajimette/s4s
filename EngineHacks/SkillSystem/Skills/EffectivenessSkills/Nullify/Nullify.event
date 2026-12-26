@@ -65,6 +65,7 @@
 	WORD SlayerID
 	WORD NullifyID
 	POIN SlayerTable
+	POIN CivilizationID
 	
 	ALIGN 4
 	Redone_Effectiveness:

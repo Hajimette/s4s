@@ -55,6 +55,8 @@ WORD HydrophobicID
 
 #include "Hydrophobic/Hydrophobic.lyn.event"
 
+#include "Nature/NatureMov.lyn.event"
+
 #include "NNN/NNN.lyn.event"
 
 ALIGN 4
@@ -104,8 +106,25 @@ CatReflexDodge:
 POIN SkillTester
 WORD CatReflexID
 
+ALIGN 4
+CivilizationCheck:
+#incbin "Civilization/Civilization.dmp"
+POIN SkillTester
+WORD CivilizationID
+WORD NullifyID
 
+ALIGN 4
+NatureGale:
+#incbin "Nature/NatureGale.dmp"
+POIN SkillTester
+WORD ForestGaleID
+POIN GaleforceEvent
+POIN NatureTerrainList
 
+ALIGN 4
+NatureTerrainList:
+BYTE 0x0C 0
+ALIGN 4
 
 
 

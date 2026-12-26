@@ -292,5 +292,5 @@ MovingMapSprite(0xC5,NormalAP,RoninWalk)
 MovingMapSprite(0xC4,NormalAP,VanguardWalk)
 MovingMapSprite(0xCB,NormalAP,BlankWalk)
 MovingMapSprite(0xCC,NormalAP,MaidenWalk)
-
+MovingMapSprite(0xCD,NormalAP,PolkaWalk)
 

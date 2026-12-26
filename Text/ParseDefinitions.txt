@@ -153,6 +153,7 @@
 [Load3StarRed] = [LoadFace][0xF7][0x2]
 [Load3StarGreen] = [LoadFace][0xF6][0x2]
 [Load3StarBlue] = [LoadFace][0xF5][0x2]
+[Giovanny] = [LoadFace][0xF4][0x2]
 
 
 // NPCs

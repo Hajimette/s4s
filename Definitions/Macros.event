@@ -162,6 +162,9 @@
 #define DoNotAttack07AI [0x07, 0x0A, 0x04, 0x00]
 
 #define Draw(AnimID,X,Y) "SVAL 1 AnimID; SVAL 0xB (X | (Y<<16)); ASMC Draw_ASMC|1"
+#define PlayEmotionEffectMulti(unitID,emotionID) "BYTE 0x40 0x0D unitID emotionID; POIN Show_map_emotion_Install+1"
+
+
 
 /*
 

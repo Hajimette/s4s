@@ -36,3 +36,10 @@ the facility.[X]
 
 ## OniObj
 Defeat Kokushibyo.[X]
+
+## ToTObj
+Escort/Defeat[X]
+
+## ToTObjStatus
+Escort civilians[N]
+or Defeat Boss.[X]
